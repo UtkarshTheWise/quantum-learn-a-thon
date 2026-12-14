@@ -13,8 +13,8 @@ An interactive Qiskit + `ipywidgets` tutorial comparing deterministic classical 
 **Track:** Track 6 – Quantum Random Number Generation (QRNG)
 
 ## Links
-- **Run on Kaggle:** <[Kaggle Link](https://www.kaggle.com/code/utaxthe/qrng-visualised-team-extended-er-diagram)>
-- **Explainer Video (YouTube):** `<FILL_YOUTUBE_VIDEO_URL>`
+- **Run on Kaggle:** [Kaggle Link](https://www.kaggle.com/code/utaxthe/qrng-visualised-team-extended-er-diagram)
+- **Explainer Video (YouTube):** [Youtube_Link](https://youtu.be/NU1M46nnALs)
 
 ## Repository Contents
 - `qrng_notebook.ipynb` — Self-contained interactive tutorial notebook (with pre-executed outputs)
